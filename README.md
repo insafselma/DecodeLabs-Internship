@@ -6,7 +6,7 @@ It simulates human interaction through pure programmatic decision-making and a c
 The system follows the Input-Process-Output (IPO) framework to ensure a transparent and controlled AI system: 
 
 /1  Input (Sanitization & Normalization):
-.Captures raw user feed.
+
 .Applies a Sanitization Engine using .lower() and .strip() to normalize inputs and ensure the logic remains deterministic
 
 /2  Process (The Logic Skeleton):
@@ -14,6 +14,7 @@ The system follows the Input-Process-Output (IPO) framework to ensure a transpar
 
 /3  Output (Feedback Loop):
 .Generates responses based on matched intents.
+
 .Implements an Atomic Operation via the .get() method to handle both lookup and a default fallback response in a single step
 
 ## Features 
